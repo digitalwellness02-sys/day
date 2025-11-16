@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Mummy 🌸</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff5f7; /* Soft pink background */
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 80vh;
+    /* You can use a personal photo here if you like, or keep this abstract one */
+    background: linear-gradient(rgba(255, 220, 230, 0.4), rgba(255, 220, 230, 0.9)),
+                url('https://images.unsplash.com/photo-1518707399486-158e8e4c194c?auto=format&fit=crop&w=1600') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(45px, 10vw, 90px);
+    color: #8a004f; /* Deep magenta */
+    text-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+    animation: fadeIn 2.5s ease;
+}
+
+@keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+
+/* --- MAIN CONTENT CONTAINER --- */
+.container {
+    width: min(95%, 1100px); /* Max width of 1100px */
+    margin: -80px auto 40px; /* Pulls content up over the hero */
+    position: relative;
+    z-index: 10;
+}
+
+/* --- INTRO SECTION (Message + Photo) --- */
+/* This will be a 2-column layout on desktops */
+.intro-section {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 column by default (mobile) */
+    gap: 30px;
+    align-items: center;
+    /* Added margin-bottom to give space for the footer */
+    margin-bottom: 50px; 
+}
+
+/* Box styling for both message and photo */
+.message-box,
+.photo-box {
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0px 10px 30px rgba(138, 0, 79, 0.1);
+    text-align: center;
+}
+
+.message-box h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(32px, 6vw, 50px);
+    color: #b4006f;
+}
+
+.message-box p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+.photo-box img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.photo-box h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(28px, 5vw, 40px);
+    color: #b4006f;
+    margin-top: 15px;
+    font-weight: 400;
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 1rem;
+    color: #888;
+    margin-top: 30px;
+}
+
+/* PETALS */
+.petal {
+    position: fixed;
+    top: -10vh;
+    animation: fall linear infinite;
+    opacity: 0.8;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+@keyframes fall {
+    0% { transform: translateY(0) rotate(0); }
+    100% { transform: translateY(110vh) rotate(360deg); }
+}
+
+/* MUSIC BUTTON */
+.music-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #ff6aa2;
+    border: none;
+    color: white;
+    padding: 14px 22px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.25);
+    z-index: 10000;
+    transition: 0.2s;
+}
+.music-btn:active {
+    transform: scale(0.92);
+}
+
+/* --- RESPONSIVENESS (Tablet & Desktop) --- */
+
+/* 1. TABLET (and small desktops) */
+@media (min-width: 768px) {
+    .intro-section {
+        /* Switch to 2 columns for the intro */
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .message-box {
+        text-align: left; /* Align message text left */
+    }
+
+    .music-btn {
+        bottom: 30px;
+        right: 30px;
+        font-size: 18px;
+    }
+}
+
+/* 2. LARGE DESKTOP */
+@media (min-width: 1024px) {
+    .hero {
+        height: 85vh;
+    }
+
+    .intro-section {
+        /* Make the message column slightly wider */
+        grid-template-columns: 1.2fr 1fr;
+        gap: 50px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>Happy Birthday Mummy 🌸</h1>
+</div>
+
+<main class="container">
+
+    <section class="intro-section">
+        
+        <div class="message-box">
+            <h2>To the Best Mom in the World...</h2>
+            <p>
+                Happy Birthday, Mummy! Thank you for your endless love, support, and guidance.
+                You are the light of our family, and we are so incredibly lucky to have you.
+            </p>
+            <p>
+                We wish you a day filled with as much joy, laughter, and warmth as you
+                bring to our lives every single day. We love you more than words can say!
+            </p>
+        </div>
+
+        <div class="photo-box">
+            <img src="photo1.JPG" alt="Mummy">
+            <h3>You are the heart of our home 💖</h3>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Made with Love by Shubh ❤️</p>
+</footer>
+
+
+<script>
+function createPetal() {
+    const petal = document.createElement('img');
+    petal.src = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAABGklEQVR42u3XywqCQBSG4e+CJ19EB+gN9Ga9iC4g9Aaqm0kMgoJbwjRvBwPFP/hY8MZ/5sBNoIgIgoB/oXwB3LBbAP8WgE2A7QJkYGYV8NszELeAEfAENsERuARcAgvgEdiAixDAmzBXZGjKxQhYBTbBJbADzOAZ+AFvIh8hYBH4AS+Bt/AFrICXyEMkLAJ/gVfBr/AKvAEviEckLAIvwavglXgBbyIfIWAT+Kj5T/AgHsTj2g5gBLJpPZSvIfi1E8gEZAJBPg8gk/cCeR/IJF/3XmDdG8gYZAxG8gYjMHEYiRfM8RjZ14wxGNk3jLEYORjR1wQxGNE3hDGYdYy1GWMBYgBimKMAxWFGgBimKMAxWFGgJgAABdC/gQ+dZ5pLAyD/aAAAAABJRU5ErkJggg==";
+    petal.classList.add("petal");
+
+    petal.style.left = Math.random() * 100 + "vw";
+    petal.style.animationDuration = (Math.random() * 4 + 6) + "s";
+    petal.style.width = (Math.random() * 20 + 20) + "px";
+
+    document.body.appendChild(petal);
+    setTimeout(() => petal.remove(), 11000);
+}
+setInterval(createPetal, 350);
+</script>
+
+<audio id="bgmusic" loop>
+    <source src="song.mp3" type="audio/mp3">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()">🎵 Play Music</button>
+
+<script>
+function toggleMusic() {
+    let music = document.getElementById("bgmusic");
+    let btn = document.querySelector(".music-btn");
+    
+    if (music.paused) {
+        music.play();
+        btn.textContent = "🎵 Pause"; // Update button text
+    } else {
+        music.pause();
+        btn.textContent = "🎵 Play Music"; // Update button text
+    }
+}
+</script>
+
+</body>
+</html>
